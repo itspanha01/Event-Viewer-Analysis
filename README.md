@@ -15,3 +15,5 @@ We are using kal and Kali linux for this analysis!
 <img src="https://avatars.githubusercontent.com/u/192026930?v=4" alt="Alt text" width="50"/>
 <img src="https://avatars.githubusercontent.com/u/196742361?v=4" alt="Alt text" width="50"/>
 <img src="https://avatars.githubusercontent.com/u/196742361?v=4" alt="Alt text" width="50"/>
+
+https://www.malware-traffic-analysis.net/2025/06/13/index.html
