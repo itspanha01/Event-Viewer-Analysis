@@ -64,14 +64,14 @@ After a successful login, a log will be written directly into the Windows Event 
 
 before brute forcing, Windows only allow for 10 login attempts before it lockouts the account. After this lockout, you will have to wait at least 10 mins before trying again. We will turn this using:
 
-![](Pasted%20image%2020260413120247.png)
+![](./Pasted%20image%2020260413120247.png)
 
 Set the lockout threshold to "**0 invalid logon attempts**"
-![](Pasted%20image%2020260413120505.png)
+![](./Pasted%20image%2020260413120505.png)
 
 Change some of the Audit policy to success and failure.
 
-![](Pasted%20image%2020260413120946.png)
+![](./Pasted%20image%2020260413120946.png)
 
 # Creating a Decoy File
 Hackers like to explore things around, so we will place a decoy file full of fake credentials to attract them. The file will also be audited as the event ID 4663, whenever it's read, write and executed.
@@ -82,17 +82,17 @@ Create a decoy file example: `credentials.txt`, `keys.xlsx` etc. Next, add conte
 #### Audit the file
 Once your `credentials.txt` or `keys.xlsx` has been created, right click on the file and select "**Properties**". In the properties tab, select **Security** --> **Advanced** --> **Add**.
 
-![](Pasted%20image%2020260414141932.png)
+![](./Pasted%20image%2020260414141932.png)
 
-![](Pasted%20image%2020260414142204.png)
+![](./Pasted%20image%2020260414142204.png)
 
 Next, click on '**Select a principal**'. A window pop-up should appear then type in '**Everyone**' underneath the '**Enter the object name to select**' section.
 
-![](Pasted%20image%2020260414142435.png)
+![](./Pasted%20image%2020260414142435.png)
 
 Finally, enable these **3 basic permissions**.
 
-![](Pasted%20image%2020260414142514.png)
+![](./Pasted%20image%2020260414142514.png)
 
 Anytime the hacker access, write or execute the file in through cmd or PowerShell, Window's Event Viewer will label it as ID 4663 (object access).
 (*Note: You must set the audit policy for object access to success and failure or for this to work.*)
