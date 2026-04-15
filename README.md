@@ -1,6 +1,6 @@
 
-**Requirements**: 
-- Kali Linux
+# Requirements: 
+- Kali Linux 
 - Windows 11
 - VMWare or VirtualBox
 
@@ -67,6 +67,7 @@ before brute forcing, Windows only allow for 10 login attempts before it lockout
 ![](Pasted_image_20260413120247.png)
 
 Set the lockout threshold to "**0 invalid logon attempts**"
+
 ![](Pasted_image_20260413120505.png)
 
 Change some of the Audit policy to success and failure.
@@ -103,7 +104,6 @@ Anytime the hacker access, write or execute the file in through cmd or PowerShel
 - **Persistence:** Did they try to create a new user or modify the registry?
 - **Lateral Movement:** Did they try to ping other machines in your VMware network (like your Kali box) to see if anything else is open?
 
----
 
 # Penetration Testing
 
@@ -130,7 +130,10 @@ He begins the process using this command:
 hydra -l user -P /usr/share/wordlists/rockyou.txt <Windows_IP> ssh
 ```
 
-Note: (Don't use lower "-p" or hydra might take the whole dir as a string instead)
+![](hydra.png)
+
+
+**Note**: (Don't use lower "-p" or hydra might take the whole dir as a string instead)
 
 #### Copying files
 ```shell
