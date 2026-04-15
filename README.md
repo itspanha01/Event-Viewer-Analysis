@@ -48,12 +48,6 @@ In PowerShell, use this commands to tell the firewall to allow port 22 for testi
 New-NetFirewallRule -Name sshd -DisplayName 'Allow SSH' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22
 ```
 
-Output:
-
-```
-Name                          : sshd                                                                                    DisplayName                   : Allow SSH                                                                               Description                   :                                                                                         DisplayGroup                  :                                                                                         Group                         :                                                                                         Enabled                       : True                                                                                    Profile                       : Any                                                                                     Platform                      : {}                                                                                      Direction                     : Inbound                                                                                 Action                        : Allow                                                                                   EdgeTraversalPolicy           : Block                                                                                   LooseSourceMapping            : False                                                                                   LocalOnlyMapping              : False                                                                                   Owner                         :                                                                                         PrimaryStatus                 : OK                                                                                      Status                        : The rule was parsed successfully from the store. (65536)                                EnforcementStatus             : NotApplicable                                                                           PolicyStoreSource             : PersistentStore                                                                         PolicyStoreSourceType         : Local                                                                                   RemoteDynamicKeywordAddresses : {}                                                                                      PolicyAppId                   :                                                                                         PackageFamilyName             :
-```
-
 ---
 
 ### Log Analysis
@@ -67,39 +61,42 @@ After a successful login, a log will be written directly into the Windows Event 
 | **4688**     | Process Created        | They ran a command (e.g., `whoami` or `dir`).       |
 | **4663**     | Object Access          | They opened or copied your "Honey-file."            |
 | **4698**     | Scheduled Task Created | They are trying to stay in the system (Persistence) |
+
 before brute forcing, Windows only allow for 10 login attempts before it lockouts the account. After this lockout, you will have to wait at least 10 mins before trying again. We will turn this using:
 
-![[Pasted image 20260413120247.png|697]]
+![](Pasted%20image%2020260413120247.png)
 
 Set the lockout threshold to "**0 invalid logon attempts**"
-![[Pasted image 20260413120505.png|697]]
+![](Pasted%20image%2020260413120505.png)
 
 Change some of the Audit policy to success and failure.
 
-![[Pasted image 20260413120946.png]]
+![](Pasted%20image%2020260413120946.png)
 
 # Creating a Decoy File
 Hackers like to explore things around, so we will place a decoy file full of fake credentials to attract them. The file will also be audited as the event ID 4663, whenever it's read, write and executed.
+
 #### Create a file type
 Create a decoy file example: `credentials.txt`, `keys.xlsx` etc. Next, add content to the file such login credentials and keys to make it seem like a legit file.
 
 #### Audit the file
 Once your `credentials.txt` or `keys.xlsx` has been created, right click on the file and select "**Properties**". In the properties tab, select **Security** --> **Advanced** --> **Add**.
 
-![[Pasted image 20260414141932.png|697]]
+![](Pasted%20image%2020260414141932.png)
 
-![[Pasted image 20260414142204.png]]
+![](Pasted%20image%2020260414142204.png)
 
 Next, click on '**Select a principal**'. A window pop-up should appear then type in '**Everyone**' underneath the '**Enter the object name to select**' section.
 
-![[Pasted image 20260414142435.png]]
+![](Pasted%20image%2020260414142435.png)
 
 Finally, enable these **3 basic permissions**.
 
-![](Pasted_image_20260414142514.png)
+![](Pasted%20image%2020260414142514.png)
 
 Anytime the hacker access, write or execute the file in through cmd or PowerShell, Window's Event Viewer will label it as ID 4663 (object access).
 (*Note: You must set the audit policy for object access to success and failure or for this to work.*)
+
 ## What to study in the Honeypot:
 
 - **Enumeration:** Did they immediately type `whoami`, `net user`, or `dir`?
@@ -107,6 +104,7 @@ Anytime the hacker access, write or execute the file in through cmd or PowerShel
 - **Lateral Movement:** Did they try to ping other machines in your VMware network (like your Kali box) to see if anything else is open?
 
 ---
+
 # Penetration Testing
 
 There will be 3 steps achieve this break in.
@@ -138,11 +136,6 @@ Note: (Don't use lower "-p" or hydra might take the whole dir as a string instea
 ```shell
 scp admin@192.16.X.X:"C:/Users/../file" /home/.../..
 ```
-
----
-<img src="image.png" alt="Alt text" width="100"/> <img src="Wireshark_logo.png" alt="Alt text" width="70"/> <img src="Wireshark_logo.png" alt="Alt text" width="70"/>
-
-We are using Kali linux and Windows for this analysis!
 
 # Contributors
 <img src="https://avatars.githubusercontent.com/u/192026930?v=4" alt="Alt text" width="50"/>
