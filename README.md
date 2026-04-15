@@ -1,7 +1,7 @@
-
-# Requirements: 
-- Kali Linux 
-- Windows 11
+A structured tutorial to brute forcing and log analysis using Hydra (Kali) and Windows Event Viewer.
+# Requirements 
+- <img src="./images/image.png" alt="Alt text" width="20"/> Kali Linux
+- <img src="./images/Windows_11_logo.png" alt="Alt text" width="80"/>
 - VMWare or VirtualBox
 
 # HoneyPot Setup
@@ -64,15 +64,15 @@ After a successful login, a log will be written directly into the Windows Event 
 
 before brute forcing, Windows only allow for 10 login attempts before it lockouts the account. After this lockout, you will have to wait at least 10 mins before trying again. We will turn this using:
 
-![](Pasted_image_20260413120247.png)
+![](/images/Pasted_image_20260413120247.png)
 
 Set the lockout threshold to "**0 invalid logon attempts**"
 
-![](Pasted_image_20260413120505.png)
+![](/images/Pasted_image_20260413120505.png)
 
 Change some of the Audit policy to success and failure.
 
-![](Pasted_image_20260413120946.png)
+![](/images/Pasted_image_20260413120946.png)
 
 # Creating a Decoy File
 Hackers like to explore things around, so we will place a decoy file full of fake credentials to attract them. The file will also be audited as the event ID 4663, whenever it's read, write and executed.
@@ -83,17 +83,17 @@ Create a decoy file example: `credentials.txt`, `keys.xlsx` etc. Next, add conte
 #### Audit the file
 Once your `credentials.txt` or `keys.xlsx` has been created, right click on the file and select "**Properties**". In the properties tab, select **Security** --> **Advanced** --> **Add**.
 
-![](Pasted_image_20260414141932.png)
+![](/images/Pasted_image_20260414141932.png)
 
-![](Pasted_image_20260414142204.png)
+![](/images/Pasted_image_20260414142204.png)
 
 Next, click on '**Select a principal**'. A window pop-up should appear then type in '**Everyone**' underneath the '**Enter the object name to select**' section.
 
-![](Pasted_image_20260414142435.png)
+![](/images/Pasted_image_20260414142435.png)
 
 Finally, enable these **3 basic permissions**.
 
-![](Pasted_image_20260414142514.png)
+![](/images/Pasted_image_20260414142514.png)
 
 Anytime the hacker access, write or execute the file in through cmd or PowerShell, Window's Event Viewer will label it as ID 4663 (object access).
 (*Note: You must set the audit policy for object access to success and failure or for this to work.*)
@@ -131,7 +131,7 @@ hydra -l user -P /usr/share/wordlists/rockyou.txt <Windows_IP> ssh
 ```
 Example:
 
-![](hydra.png)
+![](/images/hydra.png)
 
 **Note**: (Don't use lower "-p" or hydra might take the whole dir as a string instead)
 
@@ -139,7 +139,6 @@ Example:
 ```shell
 scp admin@192.16.X.X:"C:/Users/../file" /home/.../..
 ```
-
 
 
 # Contributors
