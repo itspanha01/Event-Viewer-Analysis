@@ -50,17 +50,6 @@ New-NetFirewallRule -Name sshd -DisplayName 'Allow SSH' -Enabled True -Direction
 
 ---
 
-### Log Analysis
-
-After a successful login, a log will be written directly into the Windows Event Viewer. The table below shows the different types of **Event IDs** that could show in the log file.
-
-| **Event ID** | **Meaning**            | **What the "Hacker" did**                           |
-| ------------ | ---------------------- | --------------------------------------------------- |
-| **4625**     | Logon Failure          | The Brute Force phase (Hydra is running).           |
-| **4624**     | Logon Success          | The "Break-in" (Hydra found the password).          |
-| **4688**     | Process Created        | They ran a command (e.g., `whoami` or `dir`).       |
-| **4663**     | Object Access          | They opened or copied your "Honey-file."            |
-| **4698**     | Scheduled Task Created | They are trying to stay in the system (Persistence) |
 
 before brute forcing, Windows only allow for 10 login attempts before it lockouts the account. After this lockout, you will have to wait at least 10 mins before trying again. We will turn this using:
 
@@ -98,17 +87,11 @@ Finally, enable these **3 basic permissions**.
 Anytime the hacker access, write or execute the file in through cmd or PowerShell, Window's Event Viewer will label it as ID 4663 (object access).
 (*Note: You must set the audit policy for object access to success and failure or for this to work.*)
 
-## What to study in the Honeypot:
-
-- **Enumeration:** Did they immediately type `whoami`, `net user`, or `dir`?
-- **Persistence:** Did they try to create a new user or modify the registry?
-- **Lateral Movement:** Did they try to ping other machines in your VMware network (like your Kali box) to see if anything else is open?
-
 
 # Penetration Testing
 
-There will be 3 steps achieve this break in.
-#### Scanning Port with Nmap
+
+#### Ports Scann with Nmap
 Let's say, the hacker has connected to the same network and has identified his victim's admin PC. Then, he will attempt to login remotely. He's searching for any doors or potential Open ports to get it. He turns on Kali Linux and start scanning his victim's device.
 
 ```shell
@@ -129,16 +112,32 @@ He begins the process using this command:
 ```shell
 hydra -l user -P /usr/share/wordlists/rockyou.txt <Windows_IP> ssh
 ```
-Example:
-
-![](/images/hydra.png)
 
 **Note**: (Don't use lower "-p" or hydra might take the whole dir as a string instead)
 
 #### Copying files
+
+Copying file into your local directory using this command:
 ```shell
 scp admin@192.16.X.X:"C:/Users/../file" /home/.../..
 ```
+# Log Analysis
+
+After a successful login, a log will be written directly into the Windows Event Viewer. The table below shows the different types of **Event IDs** that could show in the log file.
+
+| **Event ID** | **Meaning**            | **What the "Hacker" did**                           |
+| ------------ | ---------------------- | --------------------------------------------------- |
+| **4625**     | Logon Failure          | The Brute Force phase (Hydra is running).           |
+| **4624**     | Logon Success          | The "Break-in" (Hydra found the password).          |
+| **4688**     | Process Created        | They ran a command (e.g., `whoami` or `dir`).       |
+| **4663**     | Object Access          | They opened or copied your "Honey-file."            |
+| **4698**     | Scheduled Task Created | They are trying to stay in the system (Persistence) |
+
+## What to study in the Honeypot:
+
+- **Enumeration:** Did they immediately type `whoami`, `net user`, or `dir`?
+- **Persistence:** Did they try to create a new user or modify the registry?
+- **Lateral Movement:** Did they try to ping other machines in your VMware network (like your Kali box) to see if anything else is open?
 
 
 # Contributors
