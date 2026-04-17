@@ -1,5 +1,8 @@
 A structured tutorial to brute forcing and log analysis using Hydra (Kali) and Windows Event Viewer.
-# Requirements 
+
+# Requirements
+
+To minimize security risks, we recommend performing this test on a virtual machine.
 - <img src="./images/image.png" alt="Alt text" width="20"/> Kali Linux
 - <img src="./images/Windows_11_logo.png" alt="Alt text" width="80"/>
 - VMWare or VirtualBox
@@ -8,7 +11,9 @@ A structured tutorial to brute forcing and log analysis using Hydra (Kali) and W
 
 1. Download the `.iso` file from Microsoft
 	(https://www.microsoft.com/en-us/software-download/windows11)
+
 2. Install the Windows 11 virtual Machine into your VMware or Virtualbox 
+
 3. Setup a Local account as follows:
 	1. Name: "`admin`"  (or any preferred name)
 	2. Password "`admin1234`" (*Note: this will be your SSH password*)
@@ -17,8 +22,6 @@ A structured tutorial to brute forcing and log analysis using Hydra (Kali) and W
 Ensures both VMs are using '**NAT**' or '**Host Only**' for this to work.
 
 ### Enabling SSH inside Windows
-
-We know SSH works in port 22.
 
 Windows does not host SSH in default. However, we can turn this virtual machine into a server using 'OpenSSH Server'. To install, simply go `Settings` --> `System` --> `Optional Features` --> `View Features`.  Search for 'OpenSSH Server' and install.
 
@@ -50,26 +53,25 @@ New-NetFirewallRule -Name sshd -DisplayName 'Allow SSH' -Enabled True -Direction
 
 ---
 
-
-before brute forcing, Windows only allow for 10 login attempts before it lockouts the account. After this lockout, you will have to wait at least 10 mins before trying again. We will turn this using:
+Before you attempt to brute force, Windows only allow for 10 login attempts before it lockouts your account. You'll have to wait at least 10 mins before trying again. To remove this issue, run `Win + R` --> `secpol.msc`
 
 ![](/images/Pasted_image_20260413120247.png)
 
-Set the lockout threshold to "**0 invalid logon attempts**"
+Set the lockout threshold to '**0 invalid logon attempts**'
 
 ![](/images/Pasted_image_20260413120505.png)
 
-Change some of the Audit policy to success and failure.
+Next, go to **Aduit Policy**, Change some of the Audit policy to '**Success, Failure**'. This will be useful for analysis.
 
 ![](/images/Pasted_image_20260413120946.png)
 
 # Creating a Decoy File
-Hackers like to explore things around, so we will place a decoy file full of fake credentials to attract them. The file will also be audited as the event ID 4663, whenever it's read, write and executed.
+Hackers like to explore things around. We will place a decoy file full of fake credentials to make it seem real. (*The file will also be audited as the event ID **4663**, whenever it's read, write and executed.*)
 
-#### Create a file type
-Create a decoy file example: `credentials.txt`, `keys.xlsx` etc. Next, add content to the file such login credentials and keys to make it seem like a legit file.
+### Create a file type
+Create a decoy file with name: `credentials.txt`, `keys.xlsx` etc. Next, add content such as login credentials and keys to pretend it's legitimate.
 
-#### Audit the file
+### Audit the file
 Once your `credentials.txt` or `keys.xlsx` has been created, right click on the file and select "**Properties**". In the properties tab, select **Security** --> **Advanced** --> **Add**.
 
 ![](/images/Pasted_image_20260414141932.png)
@@ -91,8 +93,10 @@ Anytime the hacker access, write or execute the file in through cmd or PowerShel
 # Penetration Testing
 
 
-#### Ports Scann with Nmap
-Let's say, the hacker has connected to the same network and has identified his victim's admin PC. Then, he will attempt to login remotely. He's searching for any doors or potential Open ports to get it. He turns on Kali Linux and start scanning his victim's device.
+### Ports Scanning with Nmap
+Port scanning is a powerful method for
+ 
+The intruder is connected to the same network as his vitcim admin PC. Then, he will attempt to login remotely. He's searching for any doors or potential Open ports to get it. He turns on Kali Linux and start scanning his victim's device.
 
 ```shell
 nmap -p 22 admin@(ip_address)
@@ -100,11 +104,11 @@ nmap -p 22 admin@(ip_address)
 
 Example usage: `nmap -p 22 admin@192.168.1.10`
 
-#### Brute forcing using Hydra
+### Brute forcing using Hydra
 Hydra is a brute forcing tool used for testing passwords.
 
 
-In kali Create a text file list full of random passwords and name it `password_list.txt`
+In Kali, create a text file list full of random passwords and name it `password_list.txt` (make sure to add the real password "admin1234" as well)
 
 
 He begins the process using this command:
@@ -115,7 +119,7 @@ hydra -l user -P /usr/share/wordlists/rockyou.txt <Windows_IP> ssh
 
 **Note**: (Don't use lower "-p" or hydra might take the whole dir as a string instead)
 
-#### Copying files
+### Copying files
 
 Copying file into your local directory using this command:
 ```shell
@@ -133,12 +137,11 @@ After a successful login, a log will be written directly into the Windows Event 
 | **4663**     | Object Access          | They opened or copied your "Honey-file."            |
 | **4698**     | Scheduled Task Created | They are trying to stay in the system (Persistence) |
 
-## What to study in the Honeypot:
+#### What to study in the Honeypot:
 
 - **Enumeration:** Did they immediately type `whoami`, `net user`, or `dir`?
 - **Persistence:** Did they try to create a new user or modify the registry?
 - **Lateral Movement:** Did they try to ping other machines in your VMware network (like your Kali box) to see if anything else is open?
-
 
 # Contributors
 <img src="https://avatars.githubusercontent.com/u/192026930?v=4" alt="Alt text" width="50"/> <img src="https://avatars.githubusercontent.com/u/196742361?v=4" alt="Alt text" width="50"/> <img src="https://avatars.githubusercontent.com/u/192773343?v=4" alt="Alt text" width="50"/>
