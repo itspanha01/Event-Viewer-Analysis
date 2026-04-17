@@ -3,8 +3,8 @@ A structured tutorial to brute forcing and log analysis using Hydra (Kali) and W
 # Requirements
 
 To minimize security risks, we recommend performing this test on a virtual machine.
-- <img src="./images/image.png" alt="Alt text" width="20"/> Kali Linux
-- <img src="./images/Windows_11_logo.png" alt="Alt text" width="80"/>
+- Kali Linux
+- Windows 11 Pro
 - VMWare or VirtualBox
 
 # HoneyPot Setup
