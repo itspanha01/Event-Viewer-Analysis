@@ -1,7 +1,5 @@
 @echo off
-systeminfo > Log.txt
-ipconfig /all >> Log.txt
-whoami >> Log.txt
-dir >> Log.txt
-netstat -a >> Log.txt
-pause
+whoami > info.txt
+ipconfig /all >> info.txt
+netstat -an >> info.txt
+systeminfo >> info.txt

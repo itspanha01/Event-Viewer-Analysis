@@ -1,15 +1,26 @@
-A structured tutorial to brute forcing and log analysis using Hydra (Kali) and Windows Event Viewer.
+# Overview
 
 ![](./images/Remote_Access_Simulation_2.svg)
+A structured tutorial to brute forcing and log analysis using Hydra (Kali) and Windows Event Viewer.
 
 # Requirements
+
+<html lang="en">
+	<body>
+		<div style="display: flex; gap: 20px; align-items: center; padding: 20px;justify-content: center;">
+    		<div><img src="./images/Windows_11_logo.png" alt="Alt text" width="160" style="y: 1;"/></div>
+			<div><img src="./images/image.png" alt="Alt text" width="50"/></div>
+			<div><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Vmware_workstation_16_icon.svg/960px-Vmware_workstation_16_icon.svg.png?_=20200923084801" width="40"/></div>
+		</div>
+	</body>
+</html>
 
 To minimize security risks, we recommend performing this test on a virtual machine.
 - Kali Linux
 - Windows 11 Pro
 - VMWare or VirtualBox
 
-# HoneyPot Setup
+# 1. HoneyPot Setup
 
 1. Download the `.iso` file from Microsoft
 	(https://www.microsoft.com/en-us/software-download/windows11)
@@ -68,6 +79,7 @@ Next, go to **Aduit Policy**, Change some of the Audit policy to '**Success, Fai
 ![](/images/Pasted_image_20260413120946.png)
 
 # Creating a Decoy File
+
 Hackers like to explore things around. We will place a decoy file full of fake credentials to make it seem real. (*The file will also be audited as the event ID **4663**, whenever it's read, write and executed.*)
 
 ### Create a file type
@@ -92,7 +104,7 @@ Anytime the hacker access, write or execute the file in through cmd or PowerShel
 (*Note: You must set the audit policy for object access to success and failure or for this to work.*)
 
 
-# Penetration Testing
+# 2. Penetration Testing
 
 
 ### Ports Scanning with Nmap
@@ -127,7 +139,7 @@ Copying file into your local directory using this command:
 ```shell
 scp admin@192.16.X.X:"C:/Users/../file" /home/.../..
 ```
-# Log Analysis
+# 3. Log Analysis
 
 After a successful login, a log will be written directly into the Windows Event Viewer. The table below shows the different types of **Event IDs** that could show in the log file.
 
