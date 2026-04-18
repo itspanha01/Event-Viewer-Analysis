@@ -1,5 +1,7 @@
 A structured tutorial to brute forcing and log analysis using Hydra (Kali) and Windows Event Viewer.
 
+![](./images/Remote_Access_Simulation_2.svg)
+
 # Requirements
 
 To minimize security risks, we recommend performing this test on a virtual machine.
