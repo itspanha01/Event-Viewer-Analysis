@@ -7,7 +7,7 @@ A structured tutorial to brute forcing and log analysis using Hydra (Kali) and W
 
 <html lang="en">
 	<body>
-		<div style="display: flex; flex-direction: row; gap: 20px; align-items: center; padding: 20px;justify-content: center;">
+		<div style="display: flex; flex-direction: row; gap: 20px; align-items: center; padding: 10px; justify-content: center;">
     		<div><img src="./images/Windows_11_logo.png" alt="Alt text" width="160" style="y: 1;"/></div>
 			<div><img src="./images/image.png" alt="Alt text" width="50"/></div>
 			<div><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Vmware_workstation_16_icon.svg/960px-Vmware_workstation_16_icon.svg.png?_=20200923084801" width="40"/></div>
