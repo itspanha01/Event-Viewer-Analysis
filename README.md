@@ -113,10 +113,10 @@ Port scanning is a powerful method for
 The intruder is connected to the same network as his vitcim admin PC. Then, he will attempt to login remotely. He's searching for any doors or potential Open ports to get it. He turns on Kali Linux and start scanning his victim's device.
 
 ```shell
-nmap -p 22 admin@(ip_address)
+nmap -p 22 <ip_address>
 ```
 
-Example usage: `nmap -p 22 admin@192.168.1.10`
+Example usage: `nmap -p 22 192.168.1.10`
 
 ### Brute forcing using Hydra
 Hydra is a brute forcing tool used for testing passwords.
