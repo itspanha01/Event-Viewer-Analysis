@@ -1,0 +1,326 @@
+laptop-6cab3081\sopanha
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-6CAB3081
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek PCIe GbE Family Controller
+   Physical Address. . . . . . . . . : A8-2B-DD-54-30-36
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek 8922AE WiFi 7 PCI-E NIC #3
+   Physical Address. . . . . . . . . : 2A-B2-B9-E4-DF-F5
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek 8922AE WiFi 7 PCI-E NIC #4
+   Physical Address. . . . . . . . . : 26-B2-B9-E4-DF-F5
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Ethernet adapter VMware Network Adapter VMnet1:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : VMware Virtual Ethernet Adapter for VMnet1
+   Physical Address. . . . . . . . . : 00-50-56-C0-00-01
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::7a44:822:bc1f:b151%12(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.86.1(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Monday, April 27, 2026 8:32:10 AM
+   Lease Expires . . . . . . . . . . : Monday, April 27, 2026 10:14:56 AM
+   Default Gateway . . . . . . . . . : 
+   DHCP Server . . . . . . . . . . . : 192.168.86.254
+   DHCPv6 IAID . . . . . . . . . . . : 704663638
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-30-81-DE-7C-A8-2B-DD-54-30-36
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter VMware Network Adapter VMnet8:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : VMware Virtual Ethernet Adapter for VMnet8
+   Physical Address. . . . . . . . . : 00-50-56-C0-00-08
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::680e:e4a8:74cf:3ece%7(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.134.1(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Monday, April 27, 2026 8:32:10 AM
+   Lease Expires . . . . . . . . . . : Monday, April 27, 2026 10:14:56 AM
+   Default Gateway . . . . . . . . . : 
+   DHCP Server . . . . . . . . . . . : 192.168.134.254
+   DHCPv6 IAID . . . . . . . . . . . : 721440854
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-30-81-DE-7C-A8-2B-DD-54-30-36
+   Primary WINS Server . . . . . . . : 192.168.134.2
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek 8922AE WiFi 7 PCI-E NIC
+   Physical Address. . . . . . . . . : 24-B2-B9-E4-DF-F5
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::8e06:61ca:52a:91ee%16(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.10.49.117(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Lease Obtained. . . . . . . . . . : Monday, April 27, 2026 8:32:10 AM
+   Lease Expires . . . . . . . . . . : Monday, April 27, 2026 11:35:11 AM
+   Default Gateway . . . . . . . . . : 10.10.63.254
+   DHCP Server . . . . . . . . . . . : 10.10.63.254
+   DHCPv6 IAID . . . . . . . . . . . : 220508857
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-30-81-DE-7C-A8-2B-DD-54-30-36
+   DNS Servers . . . . . . . . . . . : 1.1.1.1
+                                       8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Active Connections
+
+  Proto  Local Address          Foreign Address        State
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:902            0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:912            0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:47546          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49668          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49669          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:57503          0.0.0.0:0              LISTENING
+  TCP    10.10.49.117:139       0.0.0.0:0              LISTENING
+  TCP    10.10.49.117:49635     52.123.128.254:443     ESTABLISHED
+  TCP    10.10.49.117:49679     104.208.203.89:443     ESTABLISHED
+  TCP    10.10.49.117:49881     64.233.188.188:5228    ESTABLISHED
+  TCP    10.10.49.117:49968     109.176.239.0:443      ESTABLISHED
+  TCP    10.10.49.117:50086     20.250.119.64:443      ESTABLISHED
+  TCP    10.10.49.117:50288     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:50590     13.107.4.254:443       ESTABLISHED
+  TCP    10.10.49.117:50593     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:50597     52.168.117.168:443     ESTABLISHED
+  TCP    10.10.49.117:51239     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:51445     13.107.5.93:443        TIME_WAIT
+  TCP    10.10.49.117:51914     44.228.123.181:443     ESTABLISHED
+  TCP    10.10.49.117:52329     13.107.226.39:443      ESTABLISHED
+  TCP    10.10.49.117:52624     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:52626     13.107.5.93:443        TIME_WAIT
+  TCP    10.10.49.117:52713     204.79.197.222:443     ESTABLISHED
+  TCP    10.10.49.117:53240     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:53318     150.171.73.16:443      ESTABLISHED
+  TCP    10.10.49.117:53680     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:55822     13.107.213.254:443     CLOSE_WAIT
+  TCP    10.10.49.117:56009     104.18.42.202:443      CLOSE_WAIT
+  TCP    10.10.49.117:56010     104.18.36.61:443       CLOSE_WAIT
+  TCP    10.10.49.117:56024     202.89.233.101:443     ESTABLISHED
+  TCP    10.10.49.117:56172     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:56764     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:56955     20.42.73.28:443        ESTABLISHED
+  TCP    10.10.49.117:57033     202.89.233.101:443     ESTABLISHED
+  TCP    10.10.49.117:57071     140.82.112.22:443      ESTABLISHED
+  TCP    10.10.49.117:57369     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:57582     202.89.233.101:443     ESTABLISHED
+  TCP    10.10.49.117:57586     52.37.188.176:443      ESTABLISHED
+  TCP    10.10.49.117:57766     140.82.112.21:443      ESTABLISHED
+  TCP    10.10.49.117:59503     202.89.233.101:443     ESTABLISHED
+  TCP    10.10.49.117:59822     18.97.36.65:443        ESTABLISHED
+  TCP    10.10.49.117:59940     202.89.233.101:443     ESTABLISHED
+  TCP    10.10.49.117:60111     135.171.142.226:443    ESTABLISHED
+  TCP    10.10.49.117:60860     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:60874     140.82.112.25:443      ESTABLISHED
+  TCP    10.10.49.117:60990     52.111.240.8:443       ESTABLISHED
+  TCP    10.10.49.117:61244     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:61730     91.108.56.129:443      ESTABLISHED
+  TCP    10.10.49.117:62764     109.176.239.0:443      ESTABLISHED
+  TCP    10.10.49.117:63266     131.253.33.254:443     ESTABLISHED
+  TCP    10.10.49.117:64128     23.49.104.183:443      ESTABLISHED
+  TCP    10.10.49.117:64132     18.97.36.13:443        ESTABLISHED
+  TCP    10.10.49.117:64139     20.42.73.28:443        ESTABLISHED
+  TCP    10.10.49.117:64435     150.171.73.16:443      TIME_WAIT
+  TCP    10.10.49.117:64982     91.108.56.129:443      ESTABLISHED
+  TCP    127.0.0.1:9080         0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:57503        127.0.0.1:64891        ESTABLISHED
+  TCP    127.0.0.1:57993        0.0.0.0:0              LISTENING
+  TCP    127.0.0.1:63082        127.0.0.1:63083        ESTABLISHED
+  TCP    127.0.0.1:63083        127.0.0.1:63082        ESTABLISHED
+  TCP    127.0.0.1:64891        127.0.0.1:57503        ESTABLISHED
+  TCP    192.168.86.1:139       0.0.0.0:0              LISTENING
+  TCP    192.168.134.1:139      0.0.0.0:0              LISTENING
+  TCP    [::]:135               [::]:0                 LISTENING
+  TCP    [::]:445               [::]:0                 LISTENING
+  TCP    [::]:47546             [::]:0                 LISTENING
+  TCP    [::]:49664             [::]:0                 LISTENING
+  TCP    [::]:49665             [::]:0                 LISTENING
+  TCP    [::]:49666             [::]:0                 LISTENING
+  TCP    [::]:49667             [::]:0                 LISTENING
+  TCP    [::]:49668             [::]:0                 LISTENING
+  TCP    [::]:49669             [::]:0                 LISTENING
+  TCP    [::]:57503             [::]:0                 LISTENING
+  TCP    [::1]:57503            [::1]:64889            ESTABLISHED
+  TCP    [::1]:57503            [::1]:64895            ESTABLISHED
+  TCP    [::1]:63084            [::1]:63085            ESTABLISHED
+  TCP    [::1]:63085            [::1]:63084            ESTABLISHED
+  TCP    [::1]:64889            [::1]:57503            ESTABLISHED
+  TCP    [::1]:64895            [::1]:57503            ESTABLISHED
+  UDP    0.0.0.0:500            *:*                    
+  UDP    0.0.0.0:4500           *:*                    
+  UDP    0.0.0.0:5050           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5355           *:*                    
+  UDP    0.0.0.0:49797          8.8.8.8:443            
+  UDP    0.0.0.0:52006          109.176.239.70:443     
+  UDP    0.0.0.0:52275          *:*                    
+  UDP    0.0.0.0:56391          *:*                    
+  UDP    0.0.0.0:58222          *:*                    
+  UDP    0.0.0.0:63153          74.125.23.84:443       
+  UDP    10.10.49.117:137       *:*                    
+  UDP    10.10.49.117:138       *:*                    
+  UDP    10.10.49.117:1900      *:*                    
+  UDP    10.10.49.117:59985     *:*                    
+  UDP    127.0.0.1:1900         *:*                    
+  UDP    127.0.0.1:10010        *:*                    
+  UDP    127.0.0.1:10011        *:*                    
+  UDP    127.0.0.1:54554        127.0.0.1:54554        
+  UDP    127.0.0.1:58476        *:*                    
+  UDP    127.0.0.1:59564        127.0.0.1:59564        
+  UDP    127.0.0.1:59986        *:*                    
+  UDP    192.168.86.1:137       *:*                    
+  UDP    192.168.86.1:138       *:*                    
+  UDP    192.168.86.1:1900      *:*                    
+  UDP    192.168.86.1:59983     *:*                    
+  UDP    192.168.134.1:137      *:*                    
+  UDP    192.168.134.1:138      *:*                    
+  UDP    192.168.134.1:1900     *:*                    
+  UDP    192.168.134.1:59984    *:*                    
+  UDP    [::]:500               *:*                    
+  UDP    [::]:4500              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5355              *:*                    
+  UDP    [::]:52275             *:*                    
+  UDP    [::]:58222             *:*                    
+  UDP    [::1]:1900             *:*                    
+  UDP    [::1]:59982            *:*                    
+  UDP    [fe80::680e:e4a8:74cf:3ece%7]:1900  *:*                    
+  UDP    [fe80::680e:e4a8:74cf:3ece%7]:59980  *:*                    
+  UDP    [fe80::7a44:822:bc1f:b151%12]:1900  *:*                    
+  UDP    [fe80::7a44:822:bc1f:b151%12]:59979  *:*                    
+  UDP    [fe80::8e06:61ca:52a:91ee%16]:1900  *:*                    
+  UDP    [fe80::8e06:61ca:52a:91ee%16]:59981  *:*                    
+
+Host Name:                     LAPTOP-6CAB3081
+OS Name:                       Microsoft Windows 11 Pro
+OS Version:                    10.0.26200 N/A Build 26200
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Workstation
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              Sopanha
+Registered Organization:       N/A
+Product ID:                    00330-81625-24300-AA841
+Original Install Date:         2/8/2026, 5:27:28 AM
+System Boot Time:              4/27/2026, 8:31:43 AM
+System Manufacturer:           LENOVO
+System Model:                  83F3
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: Intel64 Family 6 Model 198 Stepping 2 GenuineIntel ~2386 Mhz
+BIOS Version:                  LENOVO Q6CN32WW, 11/26/2025
+Windows Directory:             C:\Windows
+System Directory:              C:\Windows\system32
+Boot Device:                   \Device\HarddiskVolume1
+System Locale:                 en-us;English (United States)
+Input Locale:                  en-us;English (United States)
+Time Zone:                     (UTC+07:00) Bangkok, Hanoi, Jakarta
+Total Physical Memory:         32,189 MB
+Available Physical Memory:     16,272 MB
+Virtual Memory: Max Size:      37,053 MB
+Virtual Memory: Available:     18,260 MB
+Virtual Memory: In Use:        18,793 MB
+Page File Location(s):         C:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\LAPTOP-6CAB3081
+Hotfix(s):                     4 Hotfix(s) Installed.
+                               [01]: KB5082417
+                               [02]: KB5054156
+                               [03]: KB5083769
+                               [04]: KB5088467
+Network Card(s):               4 NIC(s) Installed.
+                               [01]: Realtek PCIe GbE Family Controller
+                                     Connection Name: Ethernet
+                                     Status:          Media disconnected
+                               [02]: Realtek 8922AE WiFi 7 PCI-E NIC
+                                     Connection Name: Wi-Fi
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     10.10.63.254
+                                     IP address(es)
+                                     [01]: 10.10.49.117
+                                     [02]: fe80::8e06:61ca:52a:91ee
+                               [03]: VMware Virtual Ethernet Adapter for VMnet1
+                                     Connection Name: VMware Network Adapter VMnet1
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.86.254
+                                     IP address(es)
+                                     [01]: 192.168.86.1
+                                     [02]: fe80::7a44:822:bc1f:b151
+                               [04]: VMware Virtual Ethernet Adapter for VMnet8
+                                     Connection Name: VMware Network Adapter VMnet8
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.134.254
+                                     IP address(es)
+                                     [01]: 192.168.134.1
+                                     [02]: fe80::680e:e4a8:74cf:3ece
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                                     Base Virtualization Support
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     Secure Boot
+                                     DMA Protection
+                                     UEFI Code Readonly
+                                     SMM Security Mitigations 1.0
+                                     Mode Based Execution Control
+                                     APIC Virtualization
+                               Services Configured:
+                                     Hypervisor enforced Code Integrity
+                               Services Running:
+                                     Hypervisor enforced Code Integrity
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Enforced
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.

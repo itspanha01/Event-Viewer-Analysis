@@ -1,7 +1,10 @@
 # Overview
 
-![](./images/Remote_Access_Simulation_2.svg)
 A structured tutorial to brute forcing and log analysis using Hydra (Kali) and Windows Event Viewer.
+![](./images/Remote_Access_Simulation_2.svg)
+
+# Scenario
+*A user in a company wants to remotely access their computer from a different location. The user decides to find a café and work there. The user is unaware of a malicious actor presented in the same local network. After a while, the user felt suspicious of activities on their computer and decides to check the log through Event Viewer...*
 
 # Requirements
 
@@ -10,23 +13,29 @@ To minimize security risks, we recommend performing this test on a virtual machi
 - Windows 11 Pro
 - VMWare or VirtualBox
 
-# 1. HoneyPot Setup
+# HoneyPot Setup
 
-1. Download the `.iso` file from Microsoft
-	(https://www.microsoft.com/en-us/software-download/windows11)
+Download the `.iso` file from Microsoft (https://www.microsoft.com/en-us/software-download/windows11)
 
-2. Install the Windows 11 virtual Machine into your VMware or Virtualbox 
+Next, Install the Windows 11 virtual Machine into your VMware or Virtualbox.
 
-3. Setup a Local account as follows:
-	1. Name: "`admin`"  (or any preferred name)
-	2. Password "`admin1234`" (*Note: this will be your SSH password*)
+## Windows Setup 
+In your new Windows, create a Local account as follows:
 
-### Network Management
-Ensures both VMs are using '**NAT**' or '**Host Only**' for this to work.
+1. Name: `admin`  (or any preferred name)
+2. Password: `admin1234` (*Note: this will be your SSH password*)
 
-### Enabling SSH inside Windows
+## Network Management
+| Virtual Machine | Username | IP Address               | Subnet mask   |
+| --------------- | -------- | ------------------------ | ------------- |
+| Windows 11        | **admin**    | **192.168.134.129** or (any) | 255.255.255.0 |
+| Kali Linux      | (any)    | **192.168.134.128** or (any) | 255.255.255.0 |
 
-Windows does not host SSH in default. However, we can turn this virtual machine into a server using 'OpenSSH Server'. To install, simply go `Settings` --> `System` --> `Optional Features` --> `View Features`.  Search for 'OpenSSH Server' and install.
+> Ensures both VMs are using '**NAT**' or '**Host Only**' for this to work.
+>
+
+## Enabling SSH inside Windows
+Windows has native service called **OpenSSH**. We can turn this virtual machine into a server using **OpenSSH Server**. To install, simply go `Settings` --> `System` --> `Optional Features` --> `View Features`.  Search for 'OpenSSH Server' and install.
 
 ### Using OpenSSH
 #### Starting OpenSSH Server
