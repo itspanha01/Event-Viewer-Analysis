@@ -1,5 +1,5 @@
 
-![Static Badge](https://img.shields.io/badge/PowerShell-5.1.26100.8115-blue) ![Static Badge](https://img.shields.io/badge/Batch_file-orange) ![Static Badge](https://img.shields.io/badge/OpenSSH-5.1.26100.8115-yellow) ![Static Badge](https://img.shields.io/badge/github-Event_Viewer_Analysis-blue?logo=github)
+![Static Badge](https://img.shields.io/badge/PowerShell-5.1.26100.8115-blue) ![Static Badge](https://img.shields.io/badge/Batch_file-orange) ![Static Badge](https://img.shields.io/badge/OpenSSH-9.5p2-yellow) ![Static Badge](https://img.shields.io/badge/github-Event_Viewer_Analysis-blue?logo=github)
 
 
 # Overview
@@ -35,8 +35,7 @@ In your new Windows, create a Local account as follows:
 | Windows 11        | **admin**    | **192.168.134.129** or (any) | 255.255.255.0 |
 | Kali Linux      | (any)    | **192.168.134.128** or (any) | 255.255.255.0 |
 
-> Ensures both VMs are using '**NAT**' or '**Host Only**' for this to work.
->
+Ensures both VMs are using '**NAT**' or '**Host Only**' for this to work.
 
 ## Enabling SSH inside Windows
 Windows has native service called **OpenSSH**. We can turn this virtual machine into a server using **OpenSSH Server**. To install, simply go `Settings` --> `System` --> `Optional Features` --> `View Features`.  Search for 'OpenSSH Server' and install.
