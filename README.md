@@ -19,7 +19,7 @@ To minimize security risks, we recommend performing this test on a virtual machi
 
 # HoneyPot Setup
 
-Download the `.iso` file from Microsoft (https://www.microsoft.com/en-us/software-download/windows11)
+Download the `.iso` file from [Microsoft](https://www.microsoft.com/en-us/software-download/windows11).
 
 Next, Install the Windows 11 virtual Machine into your VMware or Virtualbox.
 
@@ -38,12 +38,12 @@ In your new Windows, create a Local account as follows:
 Ensures both VMs are using '**NAT**' or '**Host Only**' for this to work.
 
 ## Enabling SSH inside Windows
-Windows has native service called **OpenSSH**. We can turn this virtual machine into a server using **OpenSSH Server**. To install, simply go `Settings` --> `System` --> `Optional Features` --> `View Features`.  Search for 'OpenSSH Server' and install.
+Windows has native service called **OpenSSH**. We can turn this virtual machine into a server using **OpenSSH Server**. To install, simply go **Settings** - **System** - **Optional Features** - **View Features**.  Search for '**OpenSSH Server**' and install.
 
 ### Using OpenSSH
 #### Starting OpenSSH Server
 
-Open your windows PowerShell --> **Run as administrator**. Next, enter **cmd** or **PowerShell** and run this command:
+Open your windows, run PowerShell as administrator and run this command:
 
 ```shell
 Start-Service sshd
