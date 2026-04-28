@@ -1,3 +1,7 @@
+
+![Static Badge](https://img.shields.io/badge/PowerShell-5.1.26100.8115-blue) ![Static Badge](https://img.shields.io/badge/Batch_file-orange) ![Static Badge](https://img.shields.io/badge/OpenSSH-5.1.26100.8115-yellow) ![Static Badge](https://img.shields.io/badge/github-Event_Viewer_Analysis-blue?logo=github)
+
+
 # Overview
 
 A structured tutorial to brute forcing and log analysis using Hydra (Kali) and Windows Event Viewer.
